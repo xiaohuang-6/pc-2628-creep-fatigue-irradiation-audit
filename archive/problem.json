@@ -1,0 +1,109 @@
+{
+  "id": "PC-002628",
+  "no": 2628,
+  "title": "Interaction of creep and fatigue during neutron irradiation of fusion blanket steels",
+  "summary": "How does simultaneous neutron irradiation change creep-fatigue life of fusion blanket steels, and are design rules calibrated without irradiation conservative?",
+  "statement": "Fusion blanket structures made of reduced-activation ferritic-martensitic (RAFM) or oxide dispersion-strengthened (ODS) steels will experience repeated thermal and mechanical load cycles with hold periods while they are being irradiated by neutrons. Outside a reactor, these steels soften under cyclic loading, creep during holds shortens fatigue life, and creep-fatigue life is assessed with damage-interaction rules (time-fraction or ductility-exhaustion methods, as in the RCC-MRx and ASME high-temperature codes) calibrated on unirradiated tests. During irradiation, displacement damage adds irradiation creep and changes hardening. In a fusion spectrum, transmutation also adds helium and hydrogen, which can drive cavity swelling and grain-boundary damage. Take a specified steel, a temperature in the upper part of the blanket range (roughly 450-650 C), a strain range and a hold time. How does concurrent neutron irradiation, including fusion-relevant swelling and transmutation gas, change cyclic softening and the number of cycles to crack initiation and to failure, compared with the unirradiated creep-fatigue response under the same conditions? Does the creep-fatigue interaction rule calibrated outside the reactor remain conservative under concurrent irradiation? A solution would supply in-pile (or validated equivalent) creep-fatigue data, or a validated predictive model, answering both questions. It would show how much any change lowers the temperature at which creep-fatigue damage limits component life.",
+  "field": "materials",
+  "sub": "mechanical-behaviour",
+  "also": [
+    "nuclear",
+    "condensed_matter"
+  ],
+  "tags": [
+    "irradiation creep",
+    "low-cycle fatigue",
+    "cyclic softening",
+    "cavity swelling",
+    "neutron irradiation",
+    "hold-time fatigue tests",
+    "fusion materials"
+  ],
+  "type": "computational_prediction",
+  "status": "open",
+  "recently_solved": false,
+  "year": 2022,
+  "evidence": "E3",
+  "tier": "research_frontier",
+  "checked": "2026-12-05",
+  "sources": [
+    {
+      "venue": "Journal of Physics: Energy",
+      "year": 2022,
+      "url": "https://scientific-publications.ukaea.uk/wp-content/uploads/UKAEA-CCFE-PR2238.PDF",
+      "role": "posed"
+    },
+    {
+      "venue": "Journal of Materials Research and Technology",
+      "year": 2026,
+      "url": "https://backoffice.biblio.ugent.be/download/01KCXC613W11F6XRTXFYPPEG4H/01KD34R2EX528AQY7JZ9SS41PQ",
+      "role": "progress"
+    },
+    {
+      "venue": "Fusion Engineering and Design",
+      "year": 2025,
+      "url": "https://publikationen.bibliothek.kit.edu/1000181070/171381666",
+      "role": "progress"
+    },
+    {
+      "venue": "Journal of Nuclear Materials, online October 2026",
+      "year": 2026,
+      "url": "https://publikationen.bibliothek.kit.edu/1000199188/196438891",
+      "role": "progress"
+    },
+    {
+      "venue": "U.S. Department of Energy, Fusion Science and Technology Roadmap (June 2026)",
+      "year": 2026,
+      "url": "https://www.energy.gov/documents/fusion-science-and-technology-roadmap",
+      "role": "restated as open"
+    },
+    {
+      "venue": "U.S. Department of Energy Fusion Science & Technology Roadmap",
+      "year": 2025,
+      "url": "https://www.energy.gov/sites/default/files/2025-10/fusion-s%26t-roadmap-101625.pdf",
+      "role": "restated as open"
+    },
+    {
+      "title": "The Irradiation Effects in Ferritic, Ferritic\u2013Martensitic and Austenitic Oxide Dispersion Strengthened Alloys: A Review - PMC",
+      "venue": "Materials",
+      "year": 2024,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11277775/",
+      "role": "survey"
+    },
+    {
+      "venue": "U.S. Department of Energy, Fusion Science and Technology Roadmap (June 2026)",
+      "year": 2026,
+      "url": "https://www.energy.gov/documents/fusion-science-and-technology-roadmap",
+      "role": "survey"
+    }
+  ],
+  "verification": "expert",
+  "needs_data": true,
+  "still_open": "Does the creep-fatigue interaction rule calibrated outside the reactor remain conservative under concurrent irradiation?",
+  "still_open_source": {
+    "url": "https://www.energy.gov/documents/fusion-science-and-technology-roadmap",
+    "locator": "Part II, Gaps, Core Challenge Area A, gap A7, p. 43"
+  },
+  "settled": [
+    {
+      "text": "Measures creep during neutron irradiation of pressurized tube specimens at up to about 24 dpa. Intermediate unloads give a creep-versus-dose curve at fixed pressure between interruptions.",
+      "url": "https://publikationen.bibliothek.kit.edu/1000181070/171381666",
+      "locator": "Abstract, p. 1"
+    },
+    {
+      "text": "Tests EUROFER97 Batch 3 under fatigue with holds at 450\u2013650 \u00b0C and evaluates an interaction diagram. Separate neutron campaigns measure tensile properties, toughness and irradiation creep.",
+      "url": "https://publikationen.bibliothek.kit.edu/1000199188/196438891",
+      "locator": "Section 3.5, Fig. 16, p. 14"
+    },
+    {
+      "text": "Reproduces cyclic response with a temperature- and damage-dependent model fitted to fatigue tests, including post-irradiation data at 16.3 dpa.",
+      "url": "https://backoffice.biblio.ugent.be/download/01KCXC613W11F6XRTXFYPPEG4H/01KD34R2EX528AQY7JZ9SS41PQ",
+      "locator": ""
+    },
+    {
+      "text": "Models primary creep with irradiation softening and helium-dependent re-hardening for 9Cr tempered martensitic steels. The predictions concern creep under sustained load.",
+      "url": "https://doi.org/10.3390/met15040354",
+      "locator": ""
+    }
+  ]
+}

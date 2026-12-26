@@ -1,0 +1,10 @@
+{"step": 1, "phase": "intake", "action": "check_existing_issues", "target": "OpenRSI-Foundation/physics-commons", "outcome": "zero_prior_issues_for_PC-2628_or_PC-002628"}
+{"step": 2, "phase": "intake", "action": "inspect_primary_sources", "targets": ["UKAEA-CCFE-PR(22)38", "PMC11277775", "10.1016/j.fusengdes.2025.115014", "10.1016/j.jmrt.2025.12.123", "10.1016/j.jnucmat.2026.157169", "DOE_Fusion_ST_Roadmap_2026_p43_A7"], "outcome": "direct_pdf_and_html_inspected; met15040354_HTTP403_metadata_only"}
+{"step": 3, "phase": "archive", "action": "lossless_gzip_and_sha256_manifest", "files": 7, "replicas": 512, "outcome": "verified_scheduler_logs_omitted"}
+{"step": 4, "phase": "repair", "action": "compile_iso_cpp17_strict", "flags": "-O3 -std=c++17 -Wall -Wextra -Wpedantic -Werror", "compiler": "g++ 14.3.0", "outcome": "zero_warnings_clean_build"}
+{"step": 5, "phase": "audit", "action": "replay_512_replicas_and_crt_aliasing", "unique_triples": "20/80", "fud_mismatches": 0, "replay_mismatches_6sig": 0, "max_replay_rel": "4.984e-06", "outcome": "caught_omitted_setprecision_and_75pct_aliasing"}
+{"step": 6, "phase": "compute", "action": "unconfounded_factorial_320_convergence_variants_zeroload", "cells": 320, "slip_evals": 3648000000, "cap_hits": 0, "zero_load_cycles": 6000, "outcome": "max_tau_over_Y=1.240992; euler_vs_rk4_max_dmg_rel=9.329e-03"}
+{"step": 7, "phase": "self_catch", "action": "fix_concave_bilinear_membership", "change": "max(L1,L2)<=1 -> min(L1,L2)<=1", "outcome": "caught_by_1001pt_grid_assertion_sharpened_thm3"}
+{"step": 8, "phase": "self_catch", "action": "verify_pdf_text_and_lmp_invariance", "changes": ["removed_false_holcer_artifact", "delta_T_independent_of_C"], "outcome": "7_verified_upstream_catches_and_clean_lmp_table"}
+{"step": 9, "phase": "prove", "action": "sympy_and_flint_80dps_theorems_1_to_4", "thm1_match": "20/20", "thm2_zero_load": "12/12", "thm3_bernoulli": "residual_0_n357", "thm4_catches": 7, "outcome": "all_theorems_verified"}
+{"step": 10, "phase": "verify", "action": "verify_sh_x2_and_tamper_suite", "byte_identical": true, "tamper_rejected": "14/14", "outcome": "OVERALL_PASS_ALL_CAUGHT"}

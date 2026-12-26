@@ -1,0 +1,9 @@
+CHECK_ARCHIVE_MANIFEST: PASS (7/7 SHA-256 verified)
+CHECK_ARCHIVE_CRT_AND_REPLAY: PASS (512 replicas, 20/80 triples, 60 missing, max_rel=4.984e-06)
+CHECK_LIVE_CPP_REPLAY_AND_ZERO_LOAD: PASS (16-rep max_rel=4.968e-06, zero_load=12/12 exact)
+CHECK_THM1_ODE_STABILITY: PASS (rho*=(14/125)(m/r)^2, eigs=-5r,-(145/14)r, soft/hard=5/15, match=20/20)
+CHECK_THM2_QUADRATURE_ALIASING: PASS (dirr_err=7.597e-12, zero_load=12/12)
+CHECK_THM3_BERNOULLI_INTERACTION: PASS (n=3,5,7 residual=0, RCC-MRx ec_crit=0.361435, Linear=0.569094)
+CHECK_THM4_PRIMARY_SOURCES: PASS (Liu2026 root=451.2064 C, catches=7)
+SUMMARY_JSON {"archive_irr_err": "3.720e-06", "archived_fud_mismatches": 0, "archived_max_replay_rel": "4.984e-06", "archived_missing_triples": 60, "archived_replay_mismatches": 0, "archived_replicas": 512, "archived_unique_triples": "20/80", "claim_type": "partial_result", "d0_hold150_vs_0_dmg_ratio": "1.0862..1.5635", "d3_d_irr_frac_range": "0.0980..0.4127", "euler1_vs_rk4_max_dmg_rel": "9.329e-03", "factorial_cap_hits": 0, "factorial_cells": 320, "factorial_dirr_err": "7.597e-12", "factorial_max_tau_over_Y": "1.240992", "live_cpp_16rep_max_rel": "4.968e-06", "problem": "PC-002628", "tamper_tests_rejected": "14/14", "thm1_max_rho_err": "2.718e-02", "thm1_mr_soft_hard": "5/15", "thm1_regime_matches": "20/20", "thm1_rho_star": "(14/125) * (m/r)^2", "thm1_softening_threshold": "(3/4)*sqrt(5/14)", "thm2_zero_load_exact": "12/12", "thm3_bernoulli_n357": "exact_0", "thm3_linear_ec_crit_250C": "0.569094", "thm3_rcc_mrx_ec_crit_250C": "0.361435", "thm3_rcc_mrx_ef_need_ec08": "1.120000", "thm4_liu_sigma_s_root_C": "451.2064", "thm4_upstream_catches": 7}
+OVERALL: PASS
